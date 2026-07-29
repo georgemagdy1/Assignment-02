@@ -1,0 +1,15 @@
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\bin\Debug\net8.0\OnlineStoreOrderProcessing.exe
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\bin\Debug\net8.0\OnlineStoreOrderProcessing.deps.json
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\bin\Debug\net8.0\OnlineStoreOrderProcessing.runtimeconfig.json
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\bin\Debug\net8.0\OnlineStoreOrderProcessing.dll
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\bin\Debug\net8.0\OnlineStoreOrderProcessing.pdb
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\obj\Debug\net8.0\OnlineStoreOrderProcessing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\obj\Debug\net8.0\OnlineStoreOrderProcessing.AssemblyInfoInputs.cache
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\obj\Debug\net8.0\OnlineStoreOrderProcessing.AssemblyInfo.cs
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\obj\Debug\net8.0\OnlineStoreOrderProcessing.csproj.CoreCompileInputs.cache
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\obj\Debug\net8.0\OnlineStoreOrderProcessing.sourcelink.json
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\obj\Debug\net8.0\OnlineStoreOrderProcessing.dll
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\obj\Debug\net8.0\refint\OnlineStoreOrderProcessing.dll
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\obj\Debug\net8.0\OnlineStoreOrderProcessing.pdb
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\obj\Debug\net8.0\OnlineStoreOrderProcessing.genruntimeconfig.cache
+C:\Users\george\source\repos\OnlineStoreOrderProcessing\OnlineStoreOrderProcessing\obj\Debug\net8.0\ref\OnlineStoreOrderProcessing.dll

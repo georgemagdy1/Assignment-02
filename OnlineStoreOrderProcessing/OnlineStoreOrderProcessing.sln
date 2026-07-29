@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37502.11 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineStoreOrderProcessing", "OnlineStoreOrderProcessing\OnlineStoreOrderProcessing.csproj", "{FDFE5AD4-533E-406D-8E25-8A13A37129DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDFE5AD4-533E-406D-8E25-8A13A37129DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDFE5AD4-533E-406D-8E25-8A13A37129DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDFE5AD4-533E-406D-8E25-8A13A37129DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDFE5AD4-533E-406D-8E25-8A13A37129DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AD1D64AB-C5F0-49A9-B77C-9C34B8257117}
+	EndGlobalSection
+EndGlobal
